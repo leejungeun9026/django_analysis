@@ -1,0 +1,23 @@
+{% extends '../base.html' %}
+
+{% block title %}
+  t-검정
+{% endblock %}
+
+{% block content %}
+  <div class="row gy-3">
+    <div class="col-12">
+      <h5 class="mb-2 fw-semibold">기본 개념</h5>
+      <p>t-검정은 평균 간의 차이가 우연에 의한 것인지, 통계적으로 유의미한 것인지를 판단하기 위해 사용하는 통계적 가설 검정 방법입니다.</p>
+      <p>주로 작은 표본(n < 30) 에서 정규분포를 따르는 모집단에 대해 평균 비교를 할 때 사용합니다.</p>
+    </div>
+    <div class="col-12">
+      <h5 class="mb-2 fw-semibold">종류</h5>
+      <ul>
+        <li>단일표본 t-검정 (One-sample t-test)</li>
+        <li>독립표본 t-검정 (Independent two-sample t-test)</li>
+        <li>대응표본 t-검정 (Paired t-test)</li>
+      </ul>
+    </div>
+  </div>
+{% endblock %}
